@@ -1,0 +1,421 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: Arial, sans-serif;
+}
+.navbar{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 40px;
+    background: #3b8e87;
+}
+
+
+
+nav{
+    display: flex;
+    gap: 30px;
+
+}
+nav a{
+    text-decoration: none;
+    color: #064e48;
+    font-weight: 500;
+}
+nav a:hover{
+    text-decoration: underline;
+
+}
+.hero{
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    padding: 40px;
+}
+.hero-text,.hero-img{
+    flex: 1;
+}
+.hero-img img{
+    width: 100%;
+    height: 100%;
+    display: block;
+    border-radius: 12px;
+
+}
+.hero-text p{
+    font-size: 18px;
+    color: #0a8f84;
+    margin-bottom: 40px;
+}
+.hero-text h1{
+    font-size: 42px;
+    color: #064e48;
+    margin-bottom:20px ;
+
+}
+.hero-text h3{
+
+
+}
+.hero-text button{
+    margin-top: 20px;
+    border: none;
+    padding: 12px 22px;
+color: rgba(255, 255, 255, 0.7);
+font-size: 15px;
+cursor: pointer;
+background-color: #0876c9;
+
+}
+#patient {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px;
+  background: #9ddcec;
+}
+
+/* Card: image and form side by side */
+#patient .box {
+  display: flex;
+  width: 100%;
+  max-width: 960px;
+  background: #6da5e6;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.08);
+}
+
+/* Left half: image */
+#patient .box-img {
+  flex: 1;
+  min-height: 460px;
+}
+
+#patient .box-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Right half: heading + form */
+#patient .box-form {
+  flex: 1;
+  padding: 36px;
+}
+
+#patient h2 {
+  margin: 0 0 16px;
+  font-size: 1.5rem;
+}
+
+#patient .grid {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+
+#patient label {
+  margin-top: 8px;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+#patient input,
+#patient textarea {
+  width: 100%;
+  font: inherit;
+  padding: 10px 12px;
+  border: 1px solid #c9d6db;
+  border-radius: 6px;
+  background: #fff;
+}
+
+#patient textarea {
+  min-height: 90px;
+  resize: vertical;
+}
+
+#patient input:focus,
+#patient textarea:focus {
+  outline: 3px solid rgba(11, 114, 133, 0.3);
+  border-color: #0b7285;
+}
+
+/* Buttons */
+#patient .actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+#patient .btn {
+  flex: 1;
+  padding: 11px;
+  text-align: center;
+  text-decoration: none;
+  font-weight: 600;
+  border-radius: 6px;
+  border: 1px solid #0b7285;
+}
+
+#patient .btn.primary   { background: #0b7285; color: #fff; }
+#patient .btn.secondary { background: #fff; color: #0b7285; }
+#appointment .appt {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: stretch;
+  min-height: 10vh;
+}
+
+/* Form side */
+/*#appointment .appt-form {
+  align-self: center;
+  padding: 40px 48px;
+}
+
+#appointment h2 {
+  margin: 0 0 16px;
+  font-size: 1.6rem;
+  color: #1d2b32;
+}
+
+#appointment h3 {
+  margin: 4px 0 0;
+  font-size: 1.3rem;
+  color: #b3261e;
+}
+
+#appointmentform {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+#appointmentform label {
+  margin-top: 10px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: #1d2b32;
+}
+
+#appointmentform input,
+#appointmentform select {
+  width: 100%;
+  font: inherit;
+  padding: 11px 14px;
+  border: 1px solid #d6dde1;
+  border-radius: 6px;
+  background: rgba(255, 255, 255, 0.7);
+  color: #1d2b32;
+}
+
+#appointmentform input:focus,
+#appointmentform select:focus {
+  outline: 3px solid rgba(11, 114, 133, 0.3);
+  border-color: #0b7285;
+}
+
+#appointmentform hr {
+  width: 100%;
+  margin: 22px 0 6px;
+  border: 0;
+  border-top: 2px solid #d6dde1;
+}
+
+#appointmentform .note {
+  margin: 2px 0 0;
+  font-size: 0.9rem;
+  color: #5c6f78;
+}
+
+#appointmentform .actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+#appointmentform .btn {
+  flex: 1;
+  font: inherit;
+  font-weight: 600;
+  text-align: center;
+  text-decoration: none;
+  padding: 12px;
+  border-radius: 6px;
+  border: 1px solid #0b7285;
+  cursor: pointer;
+}
+
+#appointmentform .btn.primary   { background: #0b7285; color: #fff; }
+#appointmentform .btn.primary:hover { background: #095b6a; }
+#appointmentform .btn.secondary { background: #fff; color: #0b7285; }
+
+
+#appointment .appt-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}*/
+/* Main appointment card */
+.appt-card {
+    display: flex;
+    width: 90%;
+    max-width: 1100px;
+    margin: 40px auto;
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+}
+
+/* Left side form */
+.appt-left {
+    width: 50%;
+    padding: 30px;
+}
+
+.appt-left h1 {
+    color: #176b87;
+    margin-bottom: 20px;
+}
+
+.appt-left h3 {
+    color: #a94442;
+    margin-top: 20px;
+}
+
+.appt-left label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+.appt-left input,
+.appt-left select {
+    width: 100%;
+    padding: 12px;
+    margin-top: 8px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+.note {
+    color: #777;
+    margin-top: 8px;
+}
+
+/* Right side image */
+.appt-right {
+    width: 50%;
+    position: relative;
+    min-height: 750px;
+}
+
+.appt-right img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    position: absolute;
+    inset: 0;
+}
+
+.appt-image-text {
+    position: absolute;
+    bottom: 30px;
+    left: 20px;
+    right: 20px;
+    color: white;
+    background: rgba(0,0,0,0.5);
+    padding: 20px;
+    border-radius: 10px;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    .appt-card {
+        flex-direction: column;
+    }
+
+    .appt-left,
+    .appt-right {
+        width: 100%;
+    }
+
+    .appt-right {
+        min-height: 350px;
+    }
+}
+
+/* About Section */
+
+#explore {
+    padding: 65px 20px;
+    text-align: center;
+    background-color: white;
+}
+
+.explore-content {
+    max-width: 750px;
+    margin: auto;
+}
+
+.explore-content > p:not(:first-child) {
+    color: #71817f;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.features {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.features div {
+    flex: 1;
+    padding: 22px 10px;
+    background-color: #e9f6f3;
+    border-radius: 10px;
+}
+
+.features h3 {
+    color: #19c4b6;
+    margin-bottom: 8px;
+}
+
+.features p {
+    color: #5fc6bc;
+    font-size: 13px;
+}
+
+
+/* Footer */
+
+footer {
+    text-align: center;
+    padding: 30px 15px;
+    background-color: #075c55;
+    color: white;
+}
+
+footer h3 {
+    margin-bottom: 10px;
+}
+
+footer p {
+    font-size: 13px;
+    margin-top: 8px;
+    color: #d5e9e5;
+}
+
+
